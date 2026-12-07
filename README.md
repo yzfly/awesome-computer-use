@@ -7,7 +7,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 
 [选型指南](docs/guide.md) · [远程自动化方案](docs/remote-automation.md) · [官方文档与博文](docs/reading.md) · [贡献项目](CONTRIBUTING.md) · [JSON 数据](data/projects.json)
 
-收录 **111 个项目与组件 / 108 个 GitHub 仓库 / 12 个分类**。最近整理：**2026-11-14**。以 GitHub 上游仓库为主，补充必要的官方产品文档和技术文章。
+收录 **112 个项目与组件 / 109 个 GitHub 仓库 / 12 个分类**。最近整理：**2026-12-07**。以 GitHub 上游仓库为主，补充必要的官方产品文档和技术文章。
 
 **GitHub Stars 使用 [Shields.io 动态徽章](https://shields.io/badges/git-hub-repo-stars)**，点击徽章查看仓库 Star 页面；数值自动更新，可能有缓存延迟。各分类按最近整理时的 Star 数据排序，顺序不随徽章自动变化。同一仓库的组件共享仓库 Star 数，Star 反映关注度，不代表实测质量。
 
@@ -35,7 +35,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 
 ## 目录
 
-- [桌面操作与 Computer Use](#desktop)（14）
+- [桌面操作与 Computer Use](#desktop)（15）
 - [浏览器与网页自动化](#browser)（17）
 - [编码 Agent 与通用 Harness](#harness)（16）
 - [Agent 配套：模型、记忆与多会话](#tooling)（9）
@@ -72,6 +72,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 | [AutoCua](https://github.com/ComputerUseAgent/AutoCua) | [![GitHub Stars](https://img.shields.io/github/stars/ComputerUseAgent/AutoCua?style=social)](https://github.com/ComputerUseAgent/AutoCua/stargazers) | Python SDK、Browser extension；macOS / Windows / Linux；iOS（需 macOS 主机）/ Android | 一个 Python 库驱动多种界面：用 mode 参数在桌面、浏览器（自家扩展驱动本机 Chrome）、终端编码和 iOS / Android 手机之间切换。 | 需自行配置模型供应商（如 OpenRouter）；手机操作需模拟器或 USB / Wi-Fi 连接真机。 |
 | [huashu-mac-use](https://github.com/alchaincyf/huashu-mac-use) | [![GitHub Stars](https://img.shields.io/github/stars/alchaincyf/huashu-mac-use?style=social)](https://github.com/alchaincyf/huashu-mac-use/stargazers) | Agent Skill、CLI；macOS | 让 Agent 操控 Mac 上没有 API 的原生应用：优先走应用自带命令行或内嵌 Chromium 的 CDP，必要时才操作界面，后台截图不抢焦点，每一步留取证截图。 | **社区项目** · 需给终端授予屏幕录制与辅助功能权限，首次使用编译 Swift 内核；推荐配合 agent-desktop。 |
 | [arc-cua](https://github.com/shhivv/arc-cua) | [![GitHub Stars](https://img.shields.io/github/stars/shhivv/arc-cua?style=social)](https://github.com/shhivv/arc-cua/stargazers) | MCP、Python SDK；macOS | 两件工具：arc-driver 在后台读取并操作 macOS 应用窗口（不移动用户指针、支持最小化窗口），以 MCP 提供给 Claude Code 等；arc-cua 把有边界的桌面子任务交给快速决策模型执行。 | **社区项目** · arc-driver 不需要模型或 API Key；arc-cua 循环需要决策模型供应商。 |
+| [UCU (Universal Computer Use)](https://github.com/betoxf/universal-computer-use) | [![GitHub Stars](https://img.shields.io/github/stars/betoxf/universal-computer-use?style=social)](https://github.com/betoxf/universal-computer-use/stargazers) | MCP、CLI；macOS | 让 Claude Code、opencode 等 Agent 通过辅助功能树在后台使用 Mac 应用，不移动鼠标、不抢窗口焦点。 | 基于 Vercel Labs 的 agent-desktop 构建；仅 macOS；小型较新的社区项目。不内置模型。 |
 
 <a id="browser"></a>
 

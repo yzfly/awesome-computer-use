@@ -2267,5 +2267,25 @@
     ],
     "checked_at": "2026-11-14",
     "verification": "upstream-docs"
+  },
+  {
+    "name": "UCU (Universal Computer Use)",
+    "category": "desktop",
+    "repository": "betoxf/universal-computer-use",
+    "github": "https://github.com/betoxf/universal-computer-use",
+    "interfaces": [
+      "MCP",
+      "CLI"
+    ],
+    "platforms": "macOS",
+    "description": "让 Claude Code、opencode 等 Agent 通过辅助功能树在后台使用 Mac 应用，不移动鼠标、不抢窗口焦点。",
+    "note": "基于 Vercel Labs 的 agent-desktop 构建；仅 macOS；小型较新的社区项目。不内置模型。",
+    "status": "项目",
+    "license": "Apache-2.0",
+    "sources": [
+      "https://github.com/betoxf/universal-computer-use/blob/main/ucu/README.md"
+    ],
+    "checked_at": "2026-12-07",
+    "verification": "upstream-docs"
   }
 ]
