@@ -2267,5 +2267,25 @@
     ],
     "checked_at": "2026-11-14",
     "verification": "upstream-docs"
+  },
+  {
+    "name": "Open-Skydive",
+    "category": "desktop",
+    "repository": "lancelin111/open-skydive",
+    "github": "https://github.com/lancelin111/open-skydive",
+    "interfaces": [
+      "MCP",
+      "WebSocket"
+    ],
+    "platforms": "macOS 14+（客户端）；Python 云引擎",
+    "description": "对标 OpenAI Skydive 的 macOS 实时 computer-use 栈：基于 Freefall 的 Swift 客户端加云端引擎（视觉 KV 缓存、动作流式下发、本地安全门），支持本地语音输入与 MCP。",
+    "note": "新项目；93.9 ms 首动作、96% KV 命中为作者在自建 A100（Qwen3.8-Flash-Next）上的自测，需 OpenAI/Anthropic 兼容流式视觉模型。",
+    "status": "项目",
+    "license": "MIT",
+    "sources": [
+      "https://github.com/lancelin111/open-skydive/blob/main/README.md"
+    ],
+    "checked_at": "2026-12-17",
+    "verification": "upstream-docs"
   }
 ]
