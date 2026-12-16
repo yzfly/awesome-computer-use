@@ -7,7 +7,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 
 [选型指南](docs/guide.md) · [远程自动化方案](docs/remote-automation.md) · [官方文档与博文](docs/reading.md) · [贡献项目](CONTRIBUTING.md) · [JSON 数据](data/projects.json)
 
-收录 **111 个项目与组件 / 108 个 GitHub 仓库 / 12 个分类**。最近整理：**2026-11-14**。以 GitHub 上游仓库为主，补充必要的官方产品文档和技术文章。
+收录 **112 个项目与组件 / 109 个 GitHub 仓库 / 12 个分类**。最近整理：**2026-12-17**。以 GitHub 上游仓库为主，补充必要的官方产品文档和技术文章。
 
 **GitHub Stars 使用 [Shields.io 动态徽章](https://shields.io/badges/git-hub-repo-stars)**，点击徽章查看仓库 Star 页面；数值自动更新，可能有缓存延迟。各分类按最近整理时的 Star 数据排序，顺序不随徽章自动变化。同一仓库的组件共享仓库 Star 数，Star 反映关注度，不代表实测质量。
 
@@ -35,7 +35,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 
 ## 目录
 
-- [桌面操作与 Computer Use](#desktop)（14）
+- [桌面操作与 Computer Use](#desktop)（15）
 - [浏览器与网页自动化](#browser)（17）
 - [编码 Agent 与通用 Harness](#harness)（16）
 - [Agent 配套：模型、记忆与多会话](#tooling)（9）
@@ -60,8 +60,8 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 | --- | ---: | --- | --- | --- |
 | [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | [![GitHub Stars](https://img.shields.io/github/stars/bytedance/UI-TARS-desktop?style=social)](https://github.com/bytedance/UI-TARS-desktop/stargazers) | App、CLI、Web UI；桌面 / 浏览器 | 字节跳动的多模态 Agent 项目，包含桌面操作应用与 Agent TARS 工具链。 | **已归档** · 本地、远程和浏览器模式的要求不同；模型需要另行配置。上游仓库已于 GitHub 归档，不再维护。 |
 | [Cua Driver](https://github.com/trycua/cua/tree/main/libs/cua-driver) | [![GitHub Stars](https://img.shields.io/github/stars/trycua/cua?style=social)](https://github.com/trycua/cua/stargazers) | CLI、MCP、SDK；macOS / Windows / Linux | 为 Agent 提供原生应用、窗口、元素和输入控制接口。 | 与 Cua Spaces 分开选型；后台输入有平台与应用限制。 |
-| [OmniParser / OmniTool](https://github.com/microsoft/OmniParser) | [![GitHub Stars](https://img.shields.io/github/stars/microsoft/OmniParser?style=social)](https://github.com/microsoft/OmniParser/stargazers) | Python、模型；截图解析；Windows VM 示例 | 把界面截图解析为可交互区域，辅助视觉 Agent 定位控件。 | 解析器本身不等于完整 Agent；模型权重与代码许可须分别查看。 |
 | [Vercel Agent Desktop](https://github.com/vercel-labs/agent-desktop) | [![GitHub Stars](https://img.shields.io/github/stars/vercel-labs/agent-desktop?style=social)](https://github.com/vercel-labs/agent-desktop/stargazers) | CLI、MCP、C SDK；macOS / Windows / Linux | 通过系统辅助功能树读取桌面、返回元素引用并操作原生应用。 | 不内置模型；后台操作范围取决于应用与平台。 |
+| [OmniParser / OmniTool](https://github.com/microsoft/OmniParser) | [![GitHub Stars](https://img.shields.io/github/stars/microsoft/OmniParser?style=social)](https://github.com/microsoft/OmniParser/stargazers) | Python、模型；截图解析；Windows VM 示例 | 把界面截图解析为可交互区域，辅助视觉 Agent 定位控件。 | 解析器本身不等于完整 Agent；模型权重与代码许可须分别查看。 |
 | [Claude Computer Use Demo](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo) | [![GitHub Stars](https://img.shields.io/github/stars/anthropics/claude-quickstarts?style=social)](https://github.com/anthropics/claude-quickstarts/stargazers) | Python、Docker；Linux 桌面容器 | Anthropic 官方参考实现，演示截图、动作执行、工具结果与模型循环。 | **官方示例** · 示例工程；需要模型 API 与运行环境。 |
 | [Agent S](https://github.com/simular-ai/Agent-S) | [![GitHub Stars](https://img.shields.io/github/stars/simular-ai/Agent-S?style=social)](https://github.com/simular-ai/Agent-S/stargazers) | Python、CLI；macOS / Windows / Linux | Simular 的通用电脑操作 Agent 框架，结合任务规划与 GUI 操作。 | 偏研发和实验；不同版本、模型与评测协议不能直接横比。 |
 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | [![GitHub Stars](https://img.shields.io/github/stars/CursorTouch/Windows-MCP?style=social)](https://github.com/CursorTouch/Windows-MCP/stargazers) | MCP；Windows | 通过 Windows UI 状态、键鼠和应用控制，让 Agent 操作本机桌面。 | 视觉模型并非必需；当前 Python 与 Windows 版本要求见安装文档。 |
@@ -72,6 +72,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 | [AutoCua](https://github.com/ComputerUseAgent/AutoCua) | [![GitHub Stars](https://img.shields.io/github/stars/ComputerUseAgent/AutoCua?style=social)](https://github.com/ComputerUseAgent/AutoCua/stargazers) | Python SDK、Browser extension；macOS / Windows / Linux；iOS（需 macOS 主机）/ Android | 一个 Python 库驱动多种界面：用 mode 参数在桌面、浏览器（自家扩展驱动本机 Chrome）、终端编码和 iOS / Android 手机之间切换。 | 需自行配置模型供应商（如 OpenRouter）；手机操作需模拟器或 USB / Wi-Fi 连接真机。 |
 | [huashu-mac-use](https://github.com/alchaincyf/huashu-mac-use) | [![GitHub Stars](https://img.shields.io/github/stars/alchaincyf/huashu-mac-use?style=social)](https://github.com/alchaincyf/huashu-mac-use/stargazers) | Agent Skill、CLI；macOS | 让 Agent 操控 Mac 上没有 API 的原生应用：优先走应用自带命令行或内嵌 Chromium 的 CDP，必要时才操作界面，后台截图不抢焦点，每一步留取证截图。 | **社区项目** · 需给终端授予屏幕录制与辅助功能权限，首次使用编译 Swift 内核；推荐配合 agent-desktop。 |
 | [arc-cua](https://github.com/shhivv/arc-cua) | [![GitHub Stars](https://img.shields.io/github/stars/shhivv/arc-cua?style=social)](https://github.com/shhivv/arc-cua/stargazers) | MCP、Python SDK；macOS | 两件工具：arc-driver 在后台读取并操作 macOS 应用窗口（不移动用户指针、支持最小化窗口），以 MCP 提供给 Claude Code 等；arc-cua 把有边界的桌面子任务交给快速决策模型执行。 | **社区项目** · arc-driver 不需要模型或 API Key；arc-cua 循环需要决策模型供应商。 |
+| [Open-Skydive](https://github.com/lancelin111/open-skydive) | [![GitHub Stars](https://img.shields.io/github/stars/lancelin111/open-skydive?style=social)](https://github.com/lancelin111/open-skydive/stargazers) | MCP、WebSocket；macOS 14+（客户端）；Python 云引擎 | 对标 OpenAI Skydive 的 macOS 实时 computer-use 栈：基于 Freefall 的 Swift 客户端加云端引擎（视觉 KV 缓存、动作流式下发、本地安全门），支持本地语音输入与 MCP。 | 新项目；93.9 ms 首动作、96% KV 命中为作者在自建 A100（Qwen3.8-Flash-Next）上的自测，需 OpenAI/Anthropic 兼容流式视觉模型。 |
 
 <a id="browser"></a>
 
@@ -91,11 +92,11 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | [![GitHub Stars](https://img.shields.io/github/stars/microsoft/playwright-mcp?style=social)](https://github.com/microsoft/playwright-mcp/stargazers) | MCP；macOS / Windows / Linux | Microsoft 的 Playwright MCP 服务，提供结构化页面观察和浏览器操作。 | 适合通过 MCP 接入；仍需准备浏览器运行环境。 |
 | [Selenium](https://github.com/SeleniumHQ/selenium) | [![GitHub Stars](https://img.shields.io/github/stars/SeleniumHQ/selenium?style=social)](https://github.com/SeleniumHQ/selenium/stargazers) | WebDriver、SDK；多浏览器 | 跨浏览器自动化生态，适合接入已有测试设施和远程浏览器集群。 | **基础工具** · 已有 WebDriver 流程可作为 Agent 的执行后端。 |
 | [Page Agent](https://github.com/alibaba/page-agent) | [![GitHub Stars](https://img.shields.io/github/stars/alibaba/page-agent?style=social)](https://github.com/alibaba/page-agent/stargazers) | JavaScript、浏览器扩展；网页内部 | 在网页中嵌入自然语言 GUI Agent，适合给已有 Web 产品增加操作助手。 | 网页内能力有明确边界；不等于全系统电脑操作。 |
+| [Ego Lite / ego-browser](https://github.com/citrolabs/ego-lite) | [![GitHub Stars](https://img.shields.io/github/stars/citrolabs/ego-lite?style=social)](https://github.com/citrolabs/ego-lite/stargazers) | Skill、JavaScript、CLI；macOS / Windows | 面向人与 Agent 协作的浏览器；在独立 Space 中使用页面快照、点击与填表。 | 使用 Ego Lite 中的登录状态；公开仓库的许可不代表全部浏览器发行组件。 |
 | [Stagehand](https://github.com/browserbase/stagehand) | [![GitHub Stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social)](https://github.com/browserbase/stagehand/stargazers) | SDK；浏览器；本地或云端 | 用 act、observe、extract 等接口组织网页操作和结构化信息提取。 | 适合将 AI 动作嵌入代码；需配置模型与浏览器。 |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | [![GitHub Stars](https://img.shields.io/github/stars/Skyvern-AI/skyvern?style=social)](https://github.com/Skyvern-AI/skyvern/stargazers) | SDK、API、Web UI；浏览器；自托管或云端 | 结合视觉模型与浏览器操作，编排表单、后台系统等业务流程。 | 自托管软件与商业托管服务分开评估。 |
-| [Ego Lite / ego-browser](https://github.com/citrolabs/ego-lite) | [![GitHub Stars](https://img.shields.io/github/stars/citrolabs/ego-lite?style=social)](https://github.com/citrolabs/ego-lite/stargazers) | Skill、JavaScript、CLI；macOS / Windows | 面向人与 Agent 协作的浏览器；在独立 Space 中使用页面快照、点击与填表。 | 使用 Ego Lite 中的登录状态；公开仓库的许可不代表全部浏览器发行组件。 |
-| [Midscene.js](https://github.com/web-infra-dev/midscene) | [![GitHub Stars](https://img.shields.io/github/stars/web-infra-dev/midscene?style=social)](https://github.com/web-infra-dev/midscene/stargazers) | JavaScript、YAML、CLI；Web / Android / iOS / 桌面 | 用自然语言描述界面操作和断言，执行视觉驱动的端到端测试。 | 不同目标需要对应适配器与运行环境。 |
 | [Playwright CLI](https://github.com/microsoft/playwright-cli) | [![GitHub Stars](https://img.shields.io/github/stars/microsoft/playwright-cli?style=social)](https://github.com/microsoft/playwright-cli/stargazers) | CLI、Skill；macOS / Windows / Linux | 为编码 Agent 提供 Playwright 命令接口，支持页面操作、截图和会话。 | 适合已有 shell 能力的 Agent；与 Playwright MCP 分开使用。 |
+| [Midscene.js](https://github.com/web-infra-dev/midscene) | [![GitHub Stars](https://img.shields.io/github/stars/web-infra-dev/midscene?style=social)](https://github.com/web-infra-dev/midscene/stargazers) | JavaScript、YAML、CLI；Web / Android / iOS / 桌面 | 用自然语言描述界面操作和断言，执行视觉驱动的端到端测试。 | 不同目标需要对应适配器与运行环境。 |
 | [BrowserOS](https://github.com/browseros-ai/BrowserOS) | [![GitHub Stars](https://img.shields.io/github/stars/browseros-ai/BrowserOS?style=social)](https://github.com/browseros-ai/BrowserOS/stargazers) | App、MCP；macOS / Windows / Linux | 给外部 Agent 使用的独立浏览器，支持导入登录状态、并行标签和操作回放。 | 核验时主推 BrowserOS neo；需区分新旧产品文档。 |
 | [Nanobrowser](https://github.com/nanobrowser/nanobrowser) | [![GitHub Stars](https://img.shields.io/github/stars/nanobrowser/nanobrowser?style=social)](https://github.com/nanobrowser/nanobrowser/stargazers) | 浏览器扩展；Chrome | 在现有浏览器中用侧栏 Agent 执行网页任务，复用浏览器会话。 | 需要配置支持的模型；操作范围与扩展权限相关。 |
 
@@ -174,8 +175,8 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 | [jq](https://github.com/jqlang/jq) | [![GitHub Stars](https://img.shields.io/github/stars/jqlang/jq?style=social)](https://github.com/jqlang/jq/stargazers) | CLI、管道；JSON 数据 | 筛选、转换和汇总结构化输出，连接 Agent 与各类 API / CLI。 | **基础工具** · 适合结果校验与数据整形，本身不含模型。 |
 | [Google Workspace CLI（gws）](https://github.com/googleworkspace/cli) | [![GitHub Stars](https://img.shields.io/github/stars/googleworkspace/cli?style=social)](https://github.com/googleworkspace/cli/stargazers) | CLI、JSON、Skills；Google Workspace API | 以结构化命令操作 Drive、Gmail、Calendar、Docs、Sheets 等服务。 | 仓库归属 googleworkspace，但 README 明确写明非官方支持产品。 |
 | [gogcli（gog）](https://github.com/openclaw/gogcli) | [![GitHub Stars](https://img.shields.io/github/stars/openclaw/gogcli?style=social)](https://github.com/openclaw/gogcli/stargazers) | CLI、JSON；Google Workspace API | 面向脚本与 Agent 的 Workspace 客户端，支持账号路由与机器可读输出。 | 社区工具；当前规范仓库为 openclaw/gogcli。 |
-| [MCPorter](https://github.com/openclaw/mcporter) | [![GitHub Stars](https://img.shields.io/github/stars/openclaw/mcporter?style=social)](https://github.com/openclaw/mcporter/stargazers) | CLI、TypeScript；MCP 工具 | 从命令行发现、调用 MCP 工具，也可将工具封装成独立 CLI。 | 它是 MCP 客户端与桥接层；不是另一个电脑操作驱动。 |
 | [Gemini API CLI](https://github.com/google-gemini/gemini-api-cli) | [![GitHub Stars](https://img.shields.io/github/stars/google-gemini/gemini-api-cli?style=social)](https://github.com/google-gemini/gemini-api-cli/stargazers) | CLI、JSON；macOS / Windows / Linux | 让现有 Agent 从 shell 调用 Gemini 模型、多媒体生成、文件分析与托管 Agent。 | **官方实验性** · 无状态 API 客户端；与 Gemini CLI、Antigravity CLI 两种 Harness 区分。 |
+| [MCPorter](https://github.com/openclaw/mcporter) | [![GitHub Stars](https://img.shields.io/github/stars/openclaw/mcporter?style=social)](https://github.com/openclaw/mcporter/stargazers) | CLI、TypeScript；MCP 工具 | 从命令行发现、调用 MCP 工具，也可将工具封装成独立 CLI。 | 它是 MCP 客户端与桥接层；不是另一个电脑操作驱动。 |
 
 <a id="sandbox"></a>
 
