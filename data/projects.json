@@ -2267,5 +2267,27 @@
     ],
     "checked_at": "2026-11-14",
     "verification": "upstream-docs"
+  },
+  {
+    "name": "UltraDive",
+    "category": "desktop",
+    "repository": "ReallyFloppyPenguin/UltraDive",
+    "github": "https://github.com/ReallyFloppyPenguin/UltraDive",
+    "interfaces": [
+      "App",
+      "CLI",
+      "MCP"
+    ],
+    "platforms": "macOS（Apple 芯片）/ Windows / Linux（X11）",
+    "description": "用文字或语音下达任务，根据屏幕截图操作鼠标和键盘；也可作为 MCP 服务器，让其他 Agent 委派桌面任务。",
+    "note": "早期项目，安装包尚未签名；需要支持图像输入的模型，可用 Claude、OpenRouter 或 Ollama 等本地模型；尚不支持原生 Wayland。",
+    "status": "社区项目",
+    "license": "MIT",
+    "sources": [
+      "https://github.com/ReallyFloppyPenguin/UltraDive/blob/main/README.md",
+      "https://github.com/ReallyFloppyPenguin/UltraDive/blob/main/docs/guide/mcp.md"
+    ],
+    "checked_at": "2026-12-30",
+    "verification": "upstream-docs"
   }
 ]
