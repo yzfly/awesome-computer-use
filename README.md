@@ -7,7 +7,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 
 [选型指南](docs/guide.md) · [远程自动化方案](docs/remote-automation.md) · [官方文档与博文](docs/reading.md) · [贡献项目](CONTRIBUTING.md) · [JSON 数据](data/projects.json)
 
-收录 **111 个项目与组件 / 108 个 GitHub 仓库 / 12 个分类**。最近整理：**2026-11-14**。以 GitHub 上游仓库为主，补充必要的官方产品文档和技术文章。
+收录 **112 个项目与组件 / 109 个 GitHub 仓库 / 12 个分类**。最近整理：**2026-12-30**。以 GitHub 上游仓库为主，补充必要的官方产品文档和技术文章。
 
 **GitHub Stars 使用 [Shields.io 动态徽章](https://shields.io/badges/git-hub-repo-stars)**，点击徽章查看仓库 Star 页面；数值自动更新，可能有缓存延迟。各分类按最近整理时的 Star 数据排序，顺序不随徽章自动变化。同一仓库的组件共享仓库 Star 数，Star 反映关注度，不代表实测质量。
 
@@ -46,7 +46,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 - [手机与模拟器自动化](#mobile)（7）
 - [工作流与持续自动化](#workflow)（7）
 - [系统脚本与传统自动化](#scripting)（3）
-- [评测与研究环境](#benchmark)（2）
+- [评测与研究环境](#benchmark)（3）
 - [官方产品与阅读入口](#official-resources)
 - [如何贡献](#contributing)
 
@@ -268,6 +268,7 @@ A curated, Chinese-first collection of computer-use agents, browser automation, 
 | --- | ---: | --- | --- | --- |
 | [OSWorld](https://github.com/xlang-ai/OSWorld) | [![GitHub Stars](https://img.shields.io/github/stars/xlang-ai/OSWorld?style=social)](https://github.com/xlang-ai/OSWorld/stargazers) | 评测环境、Python；真实桌面环境 | 评估多模态 Agent 在真实电脑任务中的完成情况。 | **评测** · 研究基准；报告成绩时需注明版本、模型、步数及评分协议。 |
 | [BrowserGym](https://github.com/ServiceNow/BrowserGym) | [![GitHub Stars](https://img.shields.io/github/stars/ServiceNow/BrowserGym?style=social)](https://github.com/ServiceNow/BrowserGym/stargazers) | Python、Gym；浏览器任务 | 为浏览器 Agent 提供统一任务环境与评测接口。 | **评测** · 用于研发和可重复评估，不是日常自动化产品。 |
+| [TickCUA](https://github.com/sunggukcha/tickcua) | [![GitHub Stars](https://img.shields.io/github/stars/sunggukcha/tickcua?style=social)](https://github.com/sunggukcha/tickcua/stargazers) | 浏览器演示、Python；Chromium、RGB 屏幕帧 | 在任务列表重新排序后，评测智能体能否记住先前的短暂提示，并在按钮解锁后点击正确的行。 | **评测** · 研究基准，限定四种指令和固定列布局。训练和评测代码另见 Hugging Face，代码包不含预训练权重。 |
 
 <a id="official-resources"></a>
 
