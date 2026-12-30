@@ -1501,6 +1501,28 @@
     "verification": "upstream-docs"
   },
   {
+    "name": "TickCUA",
+    "category": "benchmark",
+    "repository": "sunggukcha/tickcua",
+    "github": "https://github.com/sunggukcha/tickcua",
+    "interfaces": [
+      "浏览器演示",
+      "Python"
+    ],
+    "platforms": "Chromium、RGB 屏幕帧",
+    "description": "在任务列表重新排序后，评测智能体能否记住先前的短暂提示，并在按钮解锁后点击正确的行。",
+    "note": "研究基准，限定四种指令和固定列布局。训练和评测代码另见 Hugging Face，代码包不含预训练权重。",
+    "status": "评测",
+    "license": "训练与评测代码 MIT，数据 CC BY 4.0",
+    "sources": [
+      "https://github.com/sunggukcha/tickcua/blob/main/README.md",
+      "https://huggingface.co/sungguk/TickCUA-0.2M",
+      "https://huggingface.co/datasets/sungguk/TickCUA-Boards"
+    ],
+    "checked_at": "2026-12-30",
+    "verification": "upstream-docs"
+  },
+  {
     "name": "Gemini API CLI",
     "category": "cli",
     "repository": "google-gemini/gemini-api-cli",
